@@ -5,7 +5,7 @@ export const Mycontext=createContext()
 export const UserContext=({children})=>{
 
     const User={
-        name:'Abhi',
+        name:'Jitesh',
         Course:'MCA'
     }
     return(
